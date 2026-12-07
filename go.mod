@@ -135,4 +135,4 @@ require (
 	oss.indeed.com/go/libtime v1.6.0 // indirect
 )
 
-replace github.com/armon/go-metrics => github.com/hashicorp/go-metrics v0.5.3
+replace github.com/armon/go-metrics => github.com/hashicorp/go-metrics v0.5.4
